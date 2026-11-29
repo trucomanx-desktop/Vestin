@@ -8,12 +8,23 @@ Program to calculate compound interest
 
 To install the package from [PyPI](https://pypi.org/project/vestin/), follow the instructions below:
 
+### With pip
 
 ```bash
 pip install --upgrade vestin
 ```
 
 Execute `which vestin` to see where it was installed, probably in `/home/USERNAME/.local/bin/vestin`.
+
+### With pipx (recommended for desktop applications)
+
+```bash
+py -m pip install --user pipx
+py -m pipx ensurepath
+pipx install vestin
+```
+
+If you need to upgrade later: `pipx upgrade vestin`
 
 ### Using
 
